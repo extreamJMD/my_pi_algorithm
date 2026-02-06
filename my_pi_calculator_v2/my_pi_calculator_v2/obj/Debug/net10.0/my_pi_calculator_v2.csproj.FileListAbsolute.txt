@@ -1,0 +1,17 @@
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\bin\Debug\net10.0\my_pi_calculator_v2.exe
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\bin\Debug\net10.0\my_pi_calculator_v2.deps.json
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\bin\Debug\net10.0\my_pi_calculator_v2.runtimeconfig.json
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\bin\Debug\net10.0\my_pi_calculator_v2.dll
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\bin\Debug\net10.0\my_pi_calculator_v2.pdb
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_calculator_v2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_calculator_v2.AssemblyInfoInputs.cache
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_calculator_v2.AssemblyInfo.cs
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_calculator_v2.csproj.CoreCompileInputs.cache
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_calculator_v2.dll
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\refint\my_pi_calculator_v2.dll
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_calculator_v2.pdb
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_calculator_v2.genruntimeconfig.cache
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\ref\my_pi_calculator_v2.dll
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\bin\Debug\net10.0\Numerics.NET.dll
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_calculator_v2.csproj.AssemblyReference.cache
+C:\Users\johan\source\repos\my_pi_calculator_v2\my_pi_calculator_v2\obj\Debug\net10.0\my_pi_ca.A2F14732.Up2Date
