@@ -1,0 +1,1 @@
+Hi i just thought of an idea/method to clalculate pi randomly in class so i thought i'd try it out. it does work but ofc it's not the most efficient. As much as i wish what i made was a completely new algroithm i'm guessing it already exists.
